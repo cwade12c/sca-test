@@ -1,0 +1,10 @@
+{
+  "name": "sca-test-vara",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependabot npm manifest-only test fixture using axios.",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^0.21.0"
+  }
+}
