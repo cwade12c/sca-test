@@ -1,0 +1,34 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    target-branch: sca-test-vara
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - npm
+      - variant-a
+
+  - package-ecosystem: npm
+    directory: "/"
+    target-branch: sca-test-varb
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - npm
+      - variant-b
+
+  - package-ecosystem: npm
+    directory: "/"
+    target-branch: sca-test-varc
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - npm
+      - variant-c
