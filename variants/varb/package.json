@@ -5,6 +5,6 @@
   "description": "Dependabot npm lockfile test fixture using axios.",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.21.0"
+    "axios": "^1.15.2"
   }
 }
