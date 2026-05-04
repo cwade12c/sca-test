@@ -5,7 +5,7 @@
   "description": "Dependabot npm indirect-dependency test fixture using axios and mkdirp.",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.21.0",
+    "axios": "^1.16.0",
     "mkdirp": "0.5.0"
   }
 }
